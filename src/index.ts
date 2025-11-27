@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { createServer } from "@src/server.js";
 import { logger } from "@src/logger.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
